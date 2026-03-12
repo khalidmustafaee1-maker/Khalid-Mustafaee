@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #eef2f5;
+      color: #333;
+    }
+    .container {
+      width: 80%;
+      margin: 30px auto;
+      background: #fff;
+      padding: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    header {
+      text-align: center;
+      border-bottom: 3px solid #007acc;
+      padding-bottom: 15px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #007acc;
+    }
+    header p {
+      margin: 8px 0;
+      font-size: 1.1em;
+      color: #555;
+    }
+    section {
+      margin: 25px 0;
+    }
+    section h2 {
+      border-left: 5px solid #007acc;
+      padding-left: 10px;
+      color: #007acc;
+      margin-bottom: 15px;
+    }
+    .job, .education {
+      margin-bottom: 20px;
+    }
+    .job h3, .education h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #222;
+    }
+    .job p, .education p {
+      margin: 5px 0;
+      color: #555;
+    }
+    ul {
+      margin: 8px 0 15px 20px;
+    }
+    /* Two-column layout for contact and skills */
+    .flex-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .flex-item {
+      flex: 1;
+      background: #f9fafc;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+    }
+    .flex-item h2 {
+      border: none;
+      color: #444;
+      font-size: 1.2em;
+      margin-bottom: 10px;
+    }
+    .skills li {
+      background: #007acc;
+      color: #fff;
+      display: inline-block;
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Your Name</h1>
+      <p>Email: your.email@example.com | Phone: +91-XXXXXXXXXX | Location: New Delhi, India</p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>A brief summary about yourself, your career goals, and your strengths.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>Job Title – Company Name</h3>
+        <p>Jan 2020 – Present</p>
+        <ul>
+          <li>Key responsibility or achievement #1</li>
+          <li>Key responsibility or achievement #2</li>
+          <li>Key responsibility or achievement #3</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Previous Job Title – Previous Company</h3>
+        <p>Jan 2018 – Dec 2019</p>
+        <ul>
+          <li>Key responsibility or achievement #1</li>
+          <li>Key responsibility or achievement #2</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education">
+        <h3>Degree – University Name</h3>
+        <p>2014 – 2018</p>
+      </div>
+    </section>
+
+    <div class="flex-container">
+      <div class="flex-item">
+        <h2>Contact</h2>
+        <p>Email: your.email@example.com</p>
+        <p>Phone: +91-XXXXXXXXXX</p>
+        <p>Location: New Delhi, India</p>
+      </div>
+      <div class="flex-item">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>Teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
